@@ -1,4 +1,4 @@
-# Playing with pandas and matplot python modules:
+# What is the project even about?
 This project is to introduce me to python programming and python modules pandas and matplot. I am hoping to
 hone in and develop some initial programming skills through this project.
 
