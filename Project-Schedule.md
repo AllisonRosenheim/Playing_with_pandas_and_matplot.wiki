@@ -7,4 +7,7 @@
 
 - created this repository  
 
-- uploaded python files i wrote in vs  
+- uploaded python files i wrote in vs
+
+## 05/09/25:
+- organized/updated wiki
