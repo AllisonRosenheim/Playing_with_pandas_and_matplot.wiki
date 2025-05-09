@@ -1,5 +1,6 @@
 ## Current Schedule Goal: daily contributions
-- daily research & design
+- daily research & design  
+
 -daily code enhancement
 
 ## Project schedule record
