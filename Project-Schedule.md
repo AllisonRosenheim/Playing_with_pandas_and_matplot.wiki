@@ -3,8 +3,8 @@
 
 # Project schedule record
 ## 05/08/25:
-*created my github account  
+- created my github account  
 
-*created this repository  
+- created this repository  
 
-*uploaded python files i wrote in vs  
+- uploaded python files i wrote in vs  
