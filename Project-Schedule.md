@@ -1,2 +1,2 @@
 # Current Schedule Goal:
-- daily research, sub project designs, and code enhancement
+- daily: research, sub project designs, and code enhancement
